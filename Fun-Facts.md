@@ -1,2 +1,2 @@
 1. I spent $1834.23 USD on API keys
-2. The models that I used were Claude Opus 4.6 Thinking, Gemini 3 Flash, Gemini 3.1 Pro, o3 Mini, GPT 5.1 Thinking, GPT 5.2 Thinking, Deepseek V3.2 Thinking, Kimi K2.5 Thinking, Mercury Coder 2 Thinking High, Mistral Large 3, Qwen 3.5 Plus Thinking, Seedance 2.0 Pro, Longcat Flash Thinking, and GPT 5.3 Codex Thinking.
+2. The models that I used were Claude Opus 4.6 Thinking, Gemini 3 Flash, Gemini 3.1 Pro, o3 Mini, GPT 5.1 Thinking, GPT 5.2 Thinking, Deepseek V3.2 Thinking, Kimi K2.5 Thinking, Mercury Coder 2 Thinking High, Mistral Large 3, Qwen 3.5 Plus Thinking, Seedance 2.0 Pro, Longcat Flash Thinking, GPT 5.3 Codex Thinking, and Qwen 3.6 Plus Thinking.
